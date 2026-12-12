@@ -1,0 +1,1863 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Outfit', Arial, sans-serif;
+    font-weight: 300;
+    background-color: #0A0A0A;
+    color: #E0DDD5;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: #C4A35A;
+    text-decoration: none;
+}
+
+hr {
+    display: none;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #F5F3EE;
+}
+
+p {
+    color: #E0DDD5;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+/* ============================================
+   NAVEGACIÓN
+   ============================================ */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(10, 10, 10, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    padding: 0 48px;
+}
+
+nav .nav-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+
+nav .nav-logo {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #F5F3EE;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+nav .nav-logo span {
+    color: #C4A35A;
+    font-weight: 300;
+    font-size: 0.65rem;
+    display: block;
+    letter-spacing: 2px;
+    margin-top: -4px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+
+nav ul li a {
+    color: #9A978F;
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+nav ul li a:hover {
+    color: #F5F3EE;
+}
+
+/* ============================================
+   HERO — PANTALLA COMPLETA
+   ============================================ */
+#hero {
+    min-height: 100vh;
+    background-image: url('../assets/img/hero.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+#hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.hero-contenido {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-subtitulo {
+    font-size: 0.75rem;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    color: #C4A35A;
+    margin-bottom: 32px;
+    max-width: none;
+}
+
+#hero h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(5rem, 12vw, 10rem);
+    font-weight: 300;
+    letter-spacing: 16px;
+    text-transform: uppercase;
+    color: #F5F3EE;
+    margin-bottom: 16px;
+}
+
+.hero-tagline {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.3rem;
+    font-weight: 300;
+    font-style: italic;
+    color: rgba(240, 235, 225, 0.7);
+    margin-bottom: 64px;
+    max-width: none;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 14px 40px;
+    border: 1px solid rgba(196, 163, 90, 0.6);
+    color: #C4A35A;
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.hero-btn:hover {
+    background: rgba(196, 163, 90, 0.1);
+    border-color: #C4A35A;
+    color: #C4A35A;
+}
+
+.hero-linea {
+    position: relative;
+    z-index: 1;
+    width: 1px;
+    height: 80px;
+    background: linear-gradient(to bottom, #C4A35A, transparent);
+    margin-top: 48px;
+}
+
+/* ============================================
+   SOBRE EL MUSEO
+   ============================================ */
+#about {
+    padding: 120px 24px;
+    text-align: center;
+    background: transparent;
+}
+
+#about .contenedor {
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+#about .about-etiqueta {
+    font-size: 0.7rem;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #C4A35A;
+    margin-bottom: 32px;
+}
+
+#about h2 {
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-style: italic;
+    font-weight: 300;
+    margin-bottom: 48px;
+    color: #F5F3EE;
+}
+
+#about p {
+    color: #9A978F;
+    text-align: center;
+    margin: 0 auto 24px;
+    max-width: 680px;
+    font-size: 1.05rem;
+}
+
+#about .about-separador {
+    width: 40px;
+    height: 1px;
+    background: #C4A35A;
+    margin: 48px auto 0;
+}
+
+/* ============================================
+   SALAS INMERSIVAS — PANTALLA COMPLETA
+   ============================================ */
+.sala-inmersiva {
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    padding: 80px 80px;
+    position: relative;
+}
+
+.sala-inmersiva::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.85) 0%,
+        rgba(0, 0, 0, 0.3) 50%,
+        rgba(0, 0, 0, 0.1) 100%
+    );
+}
+
+.sala-inmersiva-entrada {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+}
+
+.sala-numero {
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.7rem;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #C4A35A;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.sala-nombre {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(3.5rem, 8vw, 7rem);
+    font-weight: 300;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    color: #F5F3EE;
+    margin-bottom: 16px;
+    line-height: 1;
+}
+
+.sala-pregunta {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(1.1rem, 2.5vw, 1.6rem);
+    font-style: italic;
+    color: rgba(240, 235, 225, 0.75);
+    font-weight: 300;
+    max-width: none;
+}
+
+/* ============================================
+   CONTENIDO DE SALA — PIEZAS
+   ============================================ */
+.sala-contenido {
+    background: transparent;
+    padding: 80px 24px 120px;
+}
+
+.sala-contenido-oscura {
+    background: transparent;
+}
+
+.sala-intro-texto {
+    max-width: 680px;
+    margin: 0 auto 80px;
+    text-align: center;
+}
+
+.sala-intro-texto p {
+    color: #9A978F;
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+.pieza-inmersiva {
+    max-width: 1100px;
+    margin: 0 auto 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.pieza-izquierda {
+    direction: ltr;
+}
+
+.pieza-derecha {
+    direction: rtl;
+}
+
+.pieza-derecha > * {
+    direction: ltr;
+}
+
+.pieza-imagen {
+    overflow: hidden;
+    border-radius: 2px;
+}
+
+.pieza-imagen img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    display: block;
+    filter: brightness(0.9);
+}
+
+.pieza-texto {
+    padding: 16px 0;
+}
+
+.pieza-numero {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 3rem;
+    font-weight: 300;
+    color: rgba(196, 163, 90, 0.2);
+    display: block;
+    margin-bottom: 8px;
+    line-height: 1;
+}
+
+.pieza-texto h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+    color: #F5F3EE;
+    font-weight: 400;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.pieza-texto p {
+    font-size: 0.95rem;
+    color: #9A978F;
+    line-height: 1.9;
+    margin-bottom: 16px;
+    max-width: 480px;
+}
+
+
+
+/* ============================================
+   TRANSICIÓN ENTRE SALAS
+   ============================================ */
+#transicion {
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+#transicion::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.transicion-contenido {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+    padding: 0 24px;
+}
+
+.transicion-cita {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(1.6rem, 3.5vw, 2.8rem);
+    font-weight: 300;
+    font-style: italic;
+    color: #F5F3EE;
+    line-height: 1.5;
+    margin-bottom: 24px;
+    max-width: none;
+}
+
+.transicion-sub {
+    font-size: 0.85rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #C4A35A;
+    max-width: none;
+}
+
+/* ============================================
+   DATO DE VÉRTIGO (Cosmos)
+   ============================================ */
+.dato-vertigo {
+    text-align: center;
+    padding: 60px 24px;
+    max-width: 700px;
+    margin: 0 auto 60px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.dato-vertigo p {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(1.2rem, 2.5vw, 1.7rem);
+    font-weight: 300;
+    font-style: italic;
+    color: #E0DDD5;
+    text-align: center;
+    margin: 0 auto;
+    line-height: 1.6;
+    max-width: none;
+}
+
+/* ============================================
+   MISTERIOS (Cosmos)
+   ============================================ */
+.misterios {
+    max-width: 580px;
+    margin: 80px auto 0;
+    text-align: center;
+    padding: 48px;
+    border: 1px solid rgba(196, 163, 90, 0.12);
+    border-radius: 2px;
+}
+
+.misterios h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.4rem;
+    color: #C4A35A;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.misterios p {
+    font-size: 0.9rem;
+    color: #9A978F;
+    text-align: center;
+    margin: 0 auto;
+    max-width: none;
+    line-height: 1.8;
+}
+
+/* ============================================
+   LÍNEA DE TIEMPO
+   ============================================ */
+#lineadetiempo {
+    padding: 120px 24px;
+    background: transparent;
+}
+
+#lineadetiempo .linea-header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+#lineadetiempo .linea-etiqueta {
+    font-size: 0.7rem;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #C4A35A;
+    margin-bottom: 16px;
+    display: block;
+}
+
+#lineadetiempo h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 300;
+    margin-bottom: 16px;
+}
+
+#lineadetiempo .sala-intro {
+    color: #9A978F;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 0.95rem;
+}
+
+.timeline {
+    max-width: 760px;
+    margin: 0 auto;
+    position: relative;
+    padding-left: 60px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: linear-gradient(to bottom, transparent, #C4A35A 10%, #C4A35A 90%, transparent);
+}
+
+.timeline-item {
+    position: relative;
+    padding-bottom: 48px;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -46px;
+    top: 8px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #050505;
+    border: 2px solid #C4A35A;
+}
+
+.timeline-item .timeline-fecha {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 0.85rem;
+    letter-spacing: 3px;
+    color: #C4A35A;
+    margin-bottom: 4px;
+    display: block;
+}
+
+.timeline-item h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.3rem;
+    color: #F5F3EE;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+
+.timeline-item p {
+    font-size: 0.9rem;
+    color: #9A978F;
+    max-width: 580px;
+}
+
+/* ============================================
+   GALERÍA
+   ============================================ */
+.galeria {
+    padding: 120px 24px;
+    background: transparent;
+}
+
+.galeria h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.galeria-subtitulo {
+    text-align: center;
+    color: #9A978F;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 60px;
+}
+
+.galeria-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2px;
+}
+
+.galeria-item {
+    overflow: hidden;
+    position: relative;
+}
+
+.galeria-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    filter: brightness(0.8);
+    transition: filter 0.4s ease, transform 0.4s ease;
+}
+
+.galeria-item:hover img {
+    filter: brightness(1);
+    transform: scale(1.03);
+}
+
+.galeria-item h5 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 16px;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 0.95rem;
+    color: #F5F3EE;
+    font-weight: 400;
+    background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+}
+
+/* ============================================
+   FORMULARIO DE CONTACTO
+   ============================================ */
+.contact_form {
+    padding: 120px 24px;
+    background: transparent;
+    border-top: none;
+}
+
+.formulario {
+    max-width: 580px;
+    margin: 0 auto;
+}
+
+.formulario h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.formulario h3 {
+    text-align: center;
+    margin-bottom: 48px;
+    font-weight: 300;
+    color: #9A978F;
+    font-size: 0.9rem;
+    font-family: 'Outfit', sans-serif;
+}
+
+.formulario label {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #9A978F;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.formulario .obligatorio {
+    color: #C4A35A;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 14px 16px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 2px;
+    color: #E0DDD5;
+    font-family: 'Outfit', Arial, sans-serif;
+    font-size: 0.95rem;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+    outline: none;
+    border-color: rgba(196, 163, 90, 0.5);
+}
+
+.formulario input::placeholder,
+.formulario textarea::placeholder {
+    color: rgba(154, 151, 143, 0.4);
+}
+
+.formulario textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.formulario p {
+    margin-bottom: 24px;
+    max-width: 100%;
+}
+
+.formulario button[type="submit"] {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    background: transparent;
+    border: 1px solid rgba(196, 163, 90, 0.5);
+    color: #C4A35A;
+    font-family: 'Outfit', Arial, sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 2px;
+    margin-top: 24px;
+    transition: all 0.3s ease;
+}
+
+.formulario button[type="submit"]:hover {
+    background: rgba(196, 163, 90, 0.08);
+    border-color: #C4A35A;
+}
+
+.formulario button p {
+    margin: 0;
+    color: inherit;
+}
+
+.formulario .aviso {
+    text-align: center;
+    font-size: 0.75rem;
+    color: #9A978F;
+    margin-top: 16px;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+footer {
+    background: rgba(5, 5, 5, 0.8);
+    border-top: 1px solid rgba(255,255,255,0.04);
+    padding: 80px 24px 48px;
+}
+
+.container__footer {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 48px;
+}
+
+.box__footer .logo img {
+    max-width: 80px;
+    opacity: 0.5;
+}
+
+.box__footer h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.1rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.box__footer a {
+    display: block;
+    color: #9A978F;
+    font-size: 0.88rem;
+    margin-bottom: 8px;
+}
+
+.box__footer a:hover {
+    color: #C4A35A;
+}
+
+.box__copyright {
+    max-width: 1100px;
+    margin: 48px auto 0;
+    text-align: center;
+}
+
+.box__copyright hr {
+    display: block;
+    border: none;
+    border-top: 1px solid rgba(255,255,255,0.04);
+    margin-bottom: 24px;
+}
+
+.box__copyright p {
+    font-size: 0.78rem;
+    color: #9A978F;
+    margin: 0 auto;
+    text-align: center;
+    max-width: none;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+    nav {
+        padding: 0 20px;
+    }
+
+    nav ul {
+        gap: 16px;
+    }
+
+    nav ul li a {
+        font-size: 0.7rem;
+    }
+
+    .sala-inmersiva {
+        padding: 40px 24px;
+    }
+
+    .pieza-inmersiva {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        margin-bottom: 60px;
+    }
+
+    .pieza-derecha {
+        direction: ltr;
+    }
+
+    .pieza-imagen img {
+        height: 260px;
+    }
+
+    .container__footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .timeline {
+        padding-left: 40px;
+    }
+
+    .timeline::before {
+        left: 10px;
+    }
+
+    .timeline-item::before {
+        left: -36px;
+    }
+}
+
+/* =========================================================
+   ADAPTACIÓN INMERSIVA TIMELESS
+   Mantiene la estructura PHP existente, pero unifica el viaje visual.
+   ========================================================= */
+:root {
+    --color-fondo: #060606;
+    --color-panel: rgba(13, 12, 10, 0.56);
+    --color-panel-cosmos: rgba(5, 8, 16, 0.58);
+    --color-texto: #F5F3EE;
+    --color-texto-suave: #A8A197;
+    --color-dorado: #C4A35A;
+    --borde-suave: rgba(255,255,255,0.1);
+}
+
+body {
+    background: #050505;
+}
+
+nav {
+    background: linear-gradient(to bottom, rgba(4,4,4,0.92), rgba(4,4,4,0.62));
+}
+
+.menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    border: 1px solid rgba(196, 163, 90, 0.25);
+    background: rgba(255,255,255,0.03);
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.menu-toggle span {
+    width: 18px;
+    height: 1px;
+    background: #C4A35A;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.menu-toggle.is-open span:first-child {
+    transform: translateY(4px) rotate(45deg);
+}
+
+.menu-toggle.is-open span:last-child {
+    transform: translateY(-4px) rotate(-45deg);
+}
+
+#hero::before {
+    background:
+        radial-gradient(circle at 50% 52%, rgba(0,0,0,0.08), rgba(0,0,0,0.74) 70%),
+        linear-gradient(to bottom,
+            rgba(0,0,0,0.2) 0%,
+            rgba(0,0,0,0.3) 70%,
+            rgba(14,10,7,0.85) 100%
+        );
+}
+
+#hero h1 {
+    text-shadow: 0 18px 70px rgba(0,0,0,0.78);
+}
+
+.hero-subtitulo,
+.sala-numero,
+.linea-etiqueta,
+.about-etiqueta,
+.transicion-sub,
+.pieza-sala,
+.dato-vertigo span {
+    font-family: 'Outfit', Arial, sans-serif;
+    font-weight: 400;
+}
+
+.hero-tagline {
+    max-width: 760px;
+    padding: 0 24px;
+    color: rgba(245, 243, 238, 0.84);
+    letter-spacing: 0.5px;
+}
+
+.hero-scroll {
+    position: absolute;
+    bottom: 34px;
+    left: 50%;
+    z-index: 2;
+    width: 1px;
+    height: 80px;
+    background: linear-gradient(to bottom, rgba(196,163,90,0.75), transparent);
+    overflow: hidden;
+}
+
+.hero-scroll span {
+    display: block;
+    width: 1px;
+    height: 24px;
+    background: #F5F3EE;
+    animation: scrollPulse 2.1s ease-in-out infinite;
+}
+
+@keyframes scrollPulse {
+    0% { transform: translateY(-30px); opacity: 0; }
+    45% { opacity: 1; }
+    100% { transform: translateY(86px); opacity: 0; }
+}
+
+.hero-linea {
+    display: none;
+}
+
+#about {
+    position: relative;
+    padding: 130px 24px 140px;
+    background: transparent;
+    overflow: hidden;
+}
+
+#about::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background:
+        radial-gradient(ellipse 70% 60% at 50% 50%, transparent 0%, rgba(0,0,0,0.4) 70%, rgba(0,0,0,0.85) 100%),
+        linear-gradient(to bottom, transparent 0%, transparent 60%, rgba(6,6,8,0.7) 90%, rgb(6,6,8) 100%);
+}
+
+#about > * {
+    position: relative;
+    z-index: 1;
+}
+
+#about .contenedor {
+    position: relative;
+    padding: 56px clamp(24px, 5vw, 72px);
+    background: rgba(8, 8, 8, 0.58);
+    border: 1px solid rgba(196, 163, 90, 0.16);
+    backdrop-filter: blur(14px);
+    animation: torchBreath 8s ease-in-out infinite;
+}
+
+@keyframes torchBreath {
+    0%, 15% {
+        border-color: rgba(196, 163, 90, 0.25);
+        box-shadow:
+            0 40px 120px rgba(0, 0, 0, 0.5),
+            0 0 50px rgba(196, 163, 90, 0.08);
+    }
+    45%, 60% {
+        border-color: rgba(220, 185, 110, 0.55);
+        box-shadow:
+            0 40px 120px rgba(0, 0, 0, 0.5),
+            0 0 90px rgba(220, 175, 95, 0.22),
+            0 0 40px rgba(220, 185, 110, 0.18);
+    }
+    90%, 100% {
+        border-color: rgba(196, 163, 90, 0.25);
+        box-shadow:
+            0 40px 120px rgba(0, 0, 0, 0.5),
+            0 0 50px rgba(196, 163, 90, 0.08);
+    }
+}
+
+#about h2 {
+    font-style: normal;
+    margin-bottom: 34px;
+}
+
+#about p {
+    color: rgba(224,221,213,0.74);
+}
+
+.sala-cover {
+    min-height: 108vh;
+    align-items: center;
+    justify-content: center;
+    padding-top: 120px;
+}
+
+.sala-cover .sala-inmersiva-entrada {
+    text-align: center;
+    max-width: 880px;
+}
+
+.sala-inmersiva-entrada {
+    padding: 28px 0;
+}
+
+.sala-pregunta {
+    font-family: 'Outfit', Arial, sans-serif;
+    font-style: normal;
+    font-size: clamp(0.92rem, 1.5vw, 1.08rem);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(245,243,238,0.72);
+}
+
+.sala-contenido {
+    position: relative;
+    margin-top: -18vh;
+    padding: 40px 24px 150px;
+    background: transparent;
+    z-index: 2;
+}
+
+.sala-contenido::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 35vh;
+    pointer-events: none;
+    z-index: 0;
+    background:
+        radial-gradient(ellipse 80% 100% at 50% 0%, rgba(0,0,0,0.55), transparent 75%),
+        linear-gradient(to bottom,
+            rgb(6,6,8) 0%,
+            rgba(6,6,8,0.7) 40%,
+            transparent 100%
+        );
+}
+
+.sala-contenido > * {
+    position: relative;
+    z-index: 1;
+}
+
+.sala-universo-contenido {
+    background: transparent;
+}
+
+.sala-intro-texto {
+    position: relative;
+    max-width: 760px;
+    margin-bottom: 110px;
+    padding: 0 18px;
+}
+
+.sala-intro-texto::before {
+    content: '';
+    display: block;
+    width: 64px;
+    height: 1px;
+    margin: 0 auto 34px;
+    background: linear-gradient(to right, transparent, var(--color-dorado), transparent);
+}
+
+.sala-intro-texto p {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(1.28rem, 2.3vw, 2rem);
+    line-height: 1.55;
+    color: rgba(245,243,238,0.82);
+}
+
+.pieza-inmersiva {
+    max-width: 1160px;
+    min-height: 540px;
+    margin-bottom: 110px;
+    gap: clamp(32px, 6vw, 86px);
+}
+
+.pieza-imagen {
+    position: relative;
+    min-height: 460px;
+    border-radius: 0;
+    box-shadow: 0 36px 110px rgba(0,0,0,0.55);
+}
+
+.pieza-imagen::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, transparent, rgba(0,0,0,0.45));
+    pointer-events: none;
+}
+
+.pieza-imagen img {
+    height: 520px;
+   /* filter: brightness(1) contrast(1.04) saturate(1); */
+}
+
+.panel-vidrio {
+    padding: clamp(28px, 4vw, 46px);
+    background: var(--color-panel);
+    border: 1px solid rgba(255,255,255,0.09);
+    box-shadow: 0 38px 110px rgba(0,0,0,0.42);
+    backdrop-filter: blur(18px);
+}
+
+.panel-cosmos {
+    background: var(--color-panel-cosmos);
+}
+
+.pieza-sala {
+    font-size: 0.68rem !important;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--color-dorado) !important;
+    margin-bottom: 16px !important;
+}
+
+.pieza-numero {
+    font-size: clamp(3.2rem, 6vw, 5.5rem);
+    margin-bottom: -4px;
+    color: rgba(196, 163, 90, 0.18);
+}
+
+.pieza-texto h3 {
+    font-size: clamp(1.8rem, 3vw, 2.8rem);
+    margin-bottom: 22px;
+}
+
+.pieza-texto p {
+    color: rgba(224,221,213,0.72);
+}
+
+
+#transicion::before {
+    background:
+        radial-gradient(circle at 50% 46%, rgba(0,0,0,0.04), rgba(0,0,0,0.58) 62%, rgba(0,0,0,0.9)),
+        linear-gradient(to top, rgba(0,0,0,0.84), rgba(0,0,0,0.18));
+}
+
+.transicion-cita {
+    font-style: normal;
+    letter-spacing: 0.3px;
+}
+
+.dato-vertigo {
+    position: relative;
+    margin-bottom: 100px;
+    padding: 56px clamp(24px, 5vw, 70px);
+    background: rgba(255,255,255,0.035);
+    border: 1px solid rgba(255,255,255,0.08);
+    box-shadow: 0 34px 100px rgba(0,0,0,0.32);
+    backdrop-filter: blur(14px);
+}
+
+.dato-vertigo span {
+    display: block;
+    margin-bottom: 18px;
+    color: var(--color-dorado);
+    font-size: 0.68rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.misterios {
+    background: rgba(255,255,255,0.035);
+    backdrop-filter: blur(16px);
+}
+
+#lineadetiempo {
+    position: relative;
+    padding: 130px 24px 150px;
+    background: transparent;
+}
+
+#lineadetiempo > * {
+    position: relative;
+}
+
+#lineadetiempo h2 {
+    font-size: clamp(2.4rem, 5vw, 4.4rem);
+}
+
+.timeline {
+    display: none;
+}
+
+.timeline-visual {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.timeline-card {
+    min-height: 440px;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.08);
+    background: #111;
+    box-shadow: 0 36px 110px rgba(0,0,0,0.35);
+}
+
+.timeline-imagen {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.64) saturate(0.8);
+    transform: scale(1.03);
+    transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.timeline-card:hover .timeline-imagen {
+    transform: scale(1.08);
+    filter: brightness(0.78) saturate(0.95);
+}
+
+.timeline-card-1 .timeline-imagen { background-image: url('../img/origenes_manos.png'); }
+.timeline-card-2 .timeline-imagen { background-image: url('../img/venus.png'); }
+.timeline-card-3 .timeline-imagen { background-image: url('../img/petroglyphs.png'); }
+.timeline-card-4 .timeline-imagen { background-image: url('../img/cuneiform.png'); }
+.timeline-card-5 .timeline-imagen { background-image: url('../img/universo_contemplacion.png'); }
+.timeline-card-6 .timeline-imagen { background-image: url('../img/disco_nebra_museo.png'); }
+.timeline-card-7 .timeline-imagen { background-image: url('../img/universo_fondo.png'); }
+.timeline-card-8 .timeline-imagen { background-image: url('../img/universo_contemplacion.png'); }
+
+.timeline-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.78));
+}
+
+.timeline-contenido {
+    position: absolute;
+    z-index: 1;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 32px;
+}
+
+.timeline-contenido .timeline-fecha {
+    color: var(--color-dorado);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 0.72rem;
+    margin-bottom: 10px;
+}
+
+.timeline-contenido h3 {
+    font-size: clamp(1.35rem, 2vw, 1.8rem);
+    margin-bottom: 12px;
+}
+
+.timeline-contenido p {
+    color: rgba(224,221,213,0.73);
+    font-size: 0.9rem;
+    line-height: 1.65;
+}
+
+.galeria {
+    background: transparent;
+}
+
+.galeria h1::after {
+    content: 'Recortes visuales del recorrido';
+    display: block;
+    margin-top: 12px;
+    font-family: 'Outfit', Arial, sans-serif;
+    font-size: 0.72rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--color-dorado);
+}
+
+.galeria-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 18px;
+    padding-bottom: 22px;
+}
+
+.galeria-item {
+    min-width: min(78vw, 420px);
+    scroll-snap-align: start;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.galeria-item img {
+    height: 420px;
+}
+
+.contact_form {
+    background: transparent;
+}
+
+.formulario {
+    padding: clamp(24px, 5vw, 56px);
+    border: 1px solid rgba(255,255,255,0.08);
+    background: rgba(255,255,255,0.025);
+    backdrop-filter: blur(14px);
+}
+
+footer .logo img[src$='logo-timeless.png'] {
+    display: none;
+}
+
+footer .logo::before {
+    content: 'TIMELESS';
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    letter-spacing: 5px;
+    color: var(--color-texto);
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 900px) {
+    nav {
+        padding: 0 20px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    nav ul.nav-links {
+        position: fixed;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        padding: 26px 24px 32px;
+        display: grid;
+        gap: 18px;
+        background: rgba(5,5,5,0.96);
+        border-bottom: 1px solid rgba(255,255,255,0.08);
+        transform: translateY(-130%);
+        opacity: 0;
+        pointer-events: none;
+        transition: transform 0.32s ease, opacity 0.32s ease;
+    }
+
+    nav ul.nav-links.is-open {
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .pieza-inmersiva,
+    .timeline-visual {
+        grid-template-columns: 1fr;
+    }
+
+    .pieza-imagen,
+    .pieza-imagen img {
+        min-height: 320px;
+        height: 340px;
+    }
+
+}
+
+@media (max-width: 560px) {
+    #hero h1 {
+        letter-spacing: 8px;
+        font-size: clamp(3.7rem, 18vw, 5rem);
+    }
+
+    .hero-tagline {
+        font-size: 1.08rem;
+    }
+
+    .sala-inmersiva,
+    .sala-cover {
+        min-height: 92vh;
+        padding: 90px 24px 50px;
+    }
+
+    .sala-nombre {
+        letter-spacing: 4px;
+    }
+
+    #about .contenedor,
+    .panel-vidrio,
+    .formulario {
+        padding: 28px 22px;
+    }
+
+    .timeline-card {
+        min-height: 360px;
+    }
+}
+
+
+/* =========================================================
+   AJUSTES STHEF — interacción, transiciones y legibilidad
+   ========================================================= */
+
+main {
+    position: relative;
+    background: transparent;
+    isolation: isolate;
+}
+
+main::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        linear-gradient(to bottom,
+            rgb(14, 10, 7) 0%,
+            rgb(11, 8, 7) 18%,
+            rgb(8, 7, 8) 38%,
+            rgb(6, 6, 10) 58%,
+            rgb(4, 5, 11) 78%,
+            rgb(3, 4, 10) 100%
+        ),
+        radial-gradient(ellipse 1400px 900px at 15% 8%, rgba(196,163,90,0.09), transparent 55%),
+        radial-gradient(ellipse 1100px 800px at 85% 28%, rgba(150,110,60,0.05), transparent 55%),
+        radial-gradient(ellipse 1300px 900px at 25% 65%, rgba(70,90,135,0.06), transparent 55%),
+        radial-gradient(ellipse 1200px 900px at 75% 90%, rgba(45,65,110,0.07), transparent 55%);
+}
+
+/* Sala cover: se funde con el canvas global */
+.sala-cover {
+    margin-bottom: 0 !important;
+}
+
+.sala-cover::before {
+    background:
+        linear-gradient(to bottom,
+            rgba(6,6,8,0.7) 0%,
+            rgba(6,6,8,0.15) 10%,
+            transparent 22%
+        ),
+        linear-gradient(to top,
+            rgba(0,0,0,0.45) 0%,
+            transparent 28%
+        ) !important;
+}
+
+/* Scroll-linked scale del título de las salas-cover */
+.sala-cover {
+    overflow: hidden;
+}
+
+.sala-cover .sala-nombre {
+    transform: scale(var(--title-scale, 1)) translateY(var(--title-shift, 0));
+    transform-origin: center center;
+    will-change: transform;
+}
+
+/* Glow tibio que respira detrás del título de Orígenes */
+#sala-origenes .sala-inmersiva-entrada {
+    position: relative;
+}
+
+#sala-origenes .sala-inmersiva-entrada::before {
+    content: '';
+    position: absolute;
+    top: -180px;
+    left: -220px;
+    right: -220px;
+    bottom: -160px;
+    z-index: -1;
+    pointer-events: none;
+    background: radial-gradient(
+        ellipse 70% 80% at 50% 50%,
+        rgba(255, 140, 55, 0.15) 0%,
+        rgba(255, 95, 25, 0.08) 35%,
+        rgba(210, 70, 15, 0.03) 60%,
+        transparent 80%
+    );
+    filter: blur(55px);
+    animation: titleGlow 8s ease-in-out infinite;
+}
+
+@keyframes titleGlow {
+    0%, 15% {
+        opacity: 0.6;
+    }
+    45%, 60% {
+        opacity: 1;
+    }
+    90%, 100% {
+        opacity: 0.6;
+    }
+}
+
+.sala-cover::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 55vh;
+    background: linear-gradient(to bottom,
+        transparent 0%,
+        rgba(6, 6, 8, 0.4) 40%,
+        rgba(6, 6, 8, 0.85) 80%,
+        rgb(6, 6, 8) 100%
+    );
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* La introducción de sala baja de volumen */
+.sala-intro-texto {
+    margin-bottom: 72px !important;
+}
+
+.sala-intro-texto p {
+    font-size: clamp(1.05rem, 1.55vw, 1.38rem) !important;
+    line-height: 1.55 !important;
+    color: rgba(245,243,238,0.72) !important;
+}
+
+/* ????*/
+.pieza-imagen::after {
+    background: linear-gradient(to bottom, transparent 58%, rgba(0,0,0,0.18)) !important;
+}
+
+.pieza-imagen img {
+    filter: brightness(1) contrast(1.03) saturate(1) !important;
+}
+
+/* Dato integrado en la pieza */
+.pieza-dato {
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    color: rgba(196, 163, 90, 0.7) !important;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 0.92rem;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+/* Transición/parallax*/
+#transicion {
+    min-height: 78vh !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    text-align: left !important;
+    padding: 120px clamp(28px, 10vw, 150px) !important;
+    background-position: center 42% !important;
+}
+
+#transicion::before {
+    display: none;
+}
+
+#transicion::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 15vh;
+    background: linear-gradient(to bottom,
+        transparent 0%,
+        rgba(6, 6, 8, 0.25) 100%
+    );
+    z-index: 1;
+    pointer-events: none;
+}
+
+.transicion-contenido {
+    max-width: 520px !important;
+    padding: 0 !important;
+}
+
+.transicion-cita {
+    font-size: clamp(1.8rem, 4vw, 3.4rem) !important;
+    line-height: 1.08 !important;
+    letter-spacing: 0 !important;
+    margin-bottom: 16px !important;
+}
+
+.transicion-sub {
+    font-size: 0.72rem !important;
+    letter-spacing: 3.5px !important;
+}
+
+/* Animaciones más suaves, menos salto raro */
+.reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+#lineadetiempo h2 {
+    font-style: normal;
+}
+
+/* Responsive de la transición para que no se corte raro en móvil */
+@media (max-width: 768px) {
+    #transicion {
+        min-height: 64vh !important;
+        justify-content: center !important;
+        text-align: center !important;
+        padding: 90px 26px !important;
+    }
+
+    .transicion-contenido {
+        max-width: 360px !important;
+    }
+}
+
+/* =========================================================
+   ANIMACIONES — Transición "De la piedra al cielo"
+   ========================================================= */
+
+#transicion {
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.sky-bg {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+        linear-gradient(to bottom,
+            rgba(6,6,8,0.55) 0%,
+            rgba(6,6,8,0.4) 35%,
+            rgba(6,6,8,0.2) 70%,
+            rgba(6,6,8,0.05) 100%
+        ),
+        url('../img/transicion.png') center 42% / cover no-repeat;
+}
+
+.twinkle-stars {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.twinkle-stars::before,
+.twinkle-stars::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-repeat: no-repeat;
+}
+
+.twinkle-stars::before {
+    background-image:
+        radial-gradient(1.5px 1.5px at 8% 18%, rgba(255,255,255,0.9), transparent 60%),
+        radial-gradient(1px 1px at 14% 42%, rgba(255,255,255,0.8), transparent 60%),
+        radial-gradient(2px 2px at 22% 28%, rgba(255,255,255,0.95), transparent 60%),
+        radial-gradient(1px 1px at 31% 60%, rgba(255,255,255,0.7), transparent 60%),
+        radial-gradient(1.5px 1.5px at 44% 22%, rgba(255,245,220,0.9), transparent 60%),
+        radial-gradient(1px 1px at 52% 48%, rgba(255,255,255,0.75), transparent 60%),
+        radial-gradient(2px 2px at 63% 18%, rgba(255,255,255,0.95), transparent 60%),
+        radial-gradient(1px 1px at 71% 55%, rgba(255,255,255,0.7), transparent 60%),
+        radial-gradient(1.5px 1.5px at 82% 30%, rgba(255,255,255,0.85), transparent 60%),
+        radial-gradient(1px 1px at 91% 42%, rgba(255,245,220,0.75), transparent 60%);
+    animation: twinkleA 4.5s ease-in-out infinite;
+}
+
+.twinkle-stars::after {
+    background-image:
+        radial-gradient(1px 1px at 11% 70%, rgba(255,255,255,0.8), transparent 60%),
+        radial-gradient(1.5px 1.5px at 19% 12%, rgba(255,255,255,0.9), transparent 60%),
+        radial-gradient(1px 1px at 28% 78%, rgba(255,255,255,0.7), transparent 60%),
+        radial-gradient(2px 2px at 38% 35%, rgba(255,245,220,0.95), transparent 60%),
+        radial-gradient(1px 1px at 48% 68%, rgba(255,255,255,0.75), transparent 60%),
+        radial-gradient(1.5px 1.5px at 58% 8%, rgba(255,255,255,0.85), transparent 60%),
+        radial-gradient(1px 1px at 67% 75%, rgba(255,255,255,0.7), transparent 60%),
+        radial-gradient(2px 2px at 76% 50%, rgba(255,255,255,0.95), transparent 60%),
+        radial-gradient(1px 1px at 86% 65%, rgba(255,255,255,0.8), transparent 60%),
+        radial-gradient(1.5px 1.5px at 95% 20%, rgba(255,255,255,0.9), transparent 60%);
+    animation: twinkleB 6.5s ease-in-out infinite 1.2s;
+}
+
+@keyframes twinkleA {
+    0%, 100% { opacity: 0.85; }
+    50%      { opacity: 0.25; }
+}
+
+@keyframes twinkleB {
+    0%, 100% { opacity: 0.35; }
+    50%      { opacity: 0.95; }
+}
+
+/* =========================================================
+   CROSS-FADE — cielo se funde con la luna en sala Universo
+   ========================================================= */
+
+.cover-blend-sky {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 70vh;
+    z-index: 0;
+    pointer-events: none;
+    background-image: url('../img/transicion.png');
+    background-size: cover;
+    background-position: center bottom;
+    mask-image: linear-gradient(to bottom,
+        transparent 0%,
+        rgba(0,0,0,0.55) 10%,
+        rgba(0,0,0,0.9) 25%,
+        rgba(0,0,0,0.9) 45%,
+        rgba(0,0,0,0.55) 70%,
+        transparent 100%
+    );
+    -webkit-mask-image: linear-gradient(to bottom,
+        transparent 0%,
+        rgba(0,0,0,0.55) 10%,
+        rgba(0,0,0,0.9) 25%,
+        rgba(0,0,0,0.9) 45%,
+        rgba(0,0,0,0.55) 70%,
+        transparent 100%
+    );
+}
+
+#sala-universo.sala-cover::before {
+    z-index: 1;
+    background:
+        linear-gradient(to bottom,
+            rgba(0,0,0,0.85) 0%,
+            rgba(0,0,0,0.55) 8%,
+            rgba(0,0,0,0.25) 20%,
+            transparent 38%
+        ),
+        linear-gradient(to top,
+            rgba(0,0,0,0.45) 0%,
+            transparent 28%
+        ) !important;
+}
+
+/* =========================================================
+   HILO CONECTOR VERTICAL + PARALLAX EN PIEZAS
+   ========================================================= */
+
+.sala-contenido .thread-line {
+    position: absolute;
+    left: 50%;
+    top: 30vh;
+    bottom: 80px;
+    width: 1px;
+    pointer-events: none;
+    z-index: 0;
+    transform: translateX(-50%);
+    background: linear-gradient(
+        to bottom,
+        rgba(196, 163, 90, 0) 0%,
+        rgba(196, 163, 90, 0.35) 6%,
+        rgba(196, 163, 90, 0.35) 94%,
+        rgba(196, 163, 90, 0) 100%
+    );
+    mask-image: linear-gradient(
+        to bottom,
+        black calc(var(--thread-progress, 0) * 100%),
+        transparent calc(var(--thread-progress, 0) * 100%)
+    );
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        black calc(var(--thread-progress, 0) * 100%),
+        transparent calc(var(--thread-progress, 0) * 100%)
+    );
+}
+
+.pieza-inmersiva .pieza-imagen {
+    transform: translateY(var(--parallax-img, 0));
+    will-change: transform;
+}
+
+.pieza-inmersiva .pieza-texto {
+    transform: translateY(var(--parallax-text, 0));
+    will-change: transform;
+}
+

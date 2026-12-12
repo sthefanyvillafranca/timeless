@@ -1,0 +1,24 @@
+# Credenciales de la base de datos (usar config/db.example.php como plantilla)
+config/db.php
+
+# Variables de entorno
+.env
+.env.*
+
+# Volcados de BD con datos reales (el esquema limpio es bbdd/pi.sql)
+*.sql.gz
+*.sql.zip
+bbdd/*backup*
+bbdd/*dump*
+
+# Logs y temporales
+*.log
+*.tmp
+*.bak
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
