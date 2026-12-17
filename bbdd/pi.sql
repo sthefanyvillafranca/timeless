@@ -55,7 +55,7 @@ CREATE TABLE `datosempresa` (
 --
 
 INSERT INTO `datosempresa` (`id`, `logo`, `nombre`, `lema`) VALUES
-(1, 'logo.jpg', 'TIMELESS', 'Museo de lo eterno');
+(1, NULL, 'TIMELESS', 'Museo de lo eterno');
 
 -- --------------------------------------------------------
 
