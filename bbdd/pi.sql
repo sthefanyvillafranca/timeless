@@ -101,14 +101,10 @@ CREATE TABLE `fotos` (
 --
 
 INSERT INTO `fotos` (`id`, `url`, `descripcion`) VALUES
-(1, 'gatito.jpg', 'gatito sonriendo'),
-(2, 'gatito2.jpg', 'gatito sonriendo 2'),
-(3, 'gatito3.jpg', 'gato meme'),
-(4, 'gatito4.jpg', 'explosion'),
-(5, 'petroglyphs.png', 'Petroglifos À grabados en roca'),
-(6, 'cuneiform.png', 'Tablillas cuneiformes À Mesopotamia'),
-(7, 'venus.png', 'Venus de Willendorf À Austria'),
-(8, 'disco_nebra_museo.png', 'Disco de Nebra À Mapa del cielo en bronce');
+(5, 'petroglyphs.png', 'Petroglifos · grabados en roca'),
+(6, 'cuneiform.png', 'Tablillas cuneiformes · Mesopotamia'),
+(7, 'venus.png', 'Venus de Willendorf · Austria'),
+(8, 'disco_nebra_museo.png', 'Disco de Nebra · Mapa del cielo en bronce');
 
 -- --------------------------------------------------------
 
@@ -170,11 +166,10 @@ CREATE TABLE `menu` (
 
 INSERT INTO `menu` (`id`, `nombre`, `orden`, `enlace`, `activo`) VALUES
 (1, 'Museo', 1, '#about', 'S'),
-(2, 'Vestigios', 2, '#sala-vestigios', 'S'),
-(3, 'Cosmos', 3, '#sala-cosmos', 'S'),
-(4, 'Eterno', 4, '#sala-eterno', 'S'),
-(5, 'Cronología', 5, '#lineadetiempo', 'S'),
-(6, 'Contacto', 6, '#contacto', 'S');
+(2, 'Orígenes', 2, '#sala-origenes', 'S'),
+(3, 'Universo', 3, '#sala-universo', 'S'),
+(4, 'Cronología', 4, '#lineadetiempo', 'S'),
+(5, 'Contacto', 5, '#contacto', 'S');
 
 -- --------------------------------------------------------
 
@@ -367,7 +362,7 @@ ALTER TABLE `linea_de_tiempo`
 -- AUTO_INCREMENT de la tabla `menu`
 --
 ALTER TABLE `menu`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;
 
 --
 -- AUTO_INCREMENT de la tabla `piezas`
